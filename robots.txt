@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://khc1000z-cmd.github.io/sitemap.xml
+Sitemap: https://khc1000z-cmd.github.io/mdbkdaily/sitemap.xml
